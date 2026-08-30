@@ -1,0 +1,2 @@
+despesa;Gasolina;150,00;transporte;29/08/2026
+despesa;comida;200,00;restaurante;30/08/2026

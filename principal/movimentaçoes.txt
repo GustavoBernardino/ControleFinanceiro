@@ -1,0 +1,5 @@
+despesa;Gasolina;150.00;transporte;29/08/2026
+despesa;comida;200.00;restaurante;30/08/2026
+Despesa;Transporte;150,00;gasolina;29/09/2027
+Despesa;Gasolina;200.0;Transporte;03/03/2023
+Despesa;Alimentação;300.00;sushi;28/08/2026
